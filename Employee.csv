@@ -1,0 +1,51 @@
+Employee_ID,First_Name,Last_Name,Address,Phone_Number,Email,Job_Title,Employee_Type,Hourly_Rate,Hire_Date,Employment_Status,Termination_Date
+1,Jayden,Green,"3004 Fairfield Rd, Cincinnati, OH 45220",(937) 305-2604,jayden.green@jumbojuice-oh.com,Store Manager,Full-Time,25.50,2024-10-05,Current,
+2,Jasmine,Baker,"2384 Madison Rd, Oxford, OH 45056",(513) 441-4850,jasmine.baker@jumbojuice-oh.com,Store Manager,Full-Time,24.75,2020-02-22,Current,
+3,Ava,White,"9317 Oak Ave, Norwood, OH 45212",(513) 731-4977,ava.white@jumbojuice-oh.com,Assistant Manager,Full-Time,19.75,2020-09-29,Current,
+4,Nora,Smith,"956 Madison Rd, West Chester, OH 45069",(513) 600-9512,nora.smith@jumbojuice-oh.com,Assistant Manager,Full-Time,19.75,2020-11-17,Current,
+5,Aarav,Adams,"1011 Main St, Mason, OH 45040",(513) 420-6689,aarav.adams@jumbojuice-oh.com,Assistant Manager,Full-Time,20.75,2025-03-14,Current,
+6,Madison,Phillips,"8032 Fairfield Rd, Hamilton, OH 45013",(513) 928-8917,madison.phillips@jumbojuice-oh.com,Assistant Manager,Full-Time,20.00,2021-05-01,Current,
+7,Andre,Baker,"8581 Bridge St, Oxford, OH 45056",(513) 428-8942,andre.baker@jumbojuice-oh.com,Shift Lead,Full-Time,17.00,2021-07-15,Current,
+8,Elijah,Roberts,"5330 Dixie Hwy, Hamilton, OH 45013",(937) 743-2172,elijah.roberts@jumbojuice-oh.com,Shift Lead,Full-Time,16.75,2022-01-20,Current,
+9,Hannah,Lopez,"3152 Main St, West Chester, OH 45069",(513) 403-1620,hannah.lopez@jumbojuice-oh.com,Shift Lead,Full-Time,17.00,2026-04-17,Current,
+10,Gabriel,Patel,"1236 Colerain Ave, Hamilton, OH 45013",(859) 873-9063,gabriel.patel@jumbojuice-oh.com,Shift Lead,Full-Time,16.50,2023-01-29,Current,
+11,Sara,Jackson,"2974 Princeton Rd, Norwood, OH 45212",(513) 442-8788,sara.jackson@jumbojuice-oh.com,Shift Lead,Full-Time,16.75,2024-12-01,Current,
+12,Harper,Carter,"7720 Fairfield Rd, West Chester, OH 45069",(859) 254-9749,harper.carter@jumbojuice-oh.com,Shift Lead,Full-Time,17.25,2020-06-05,Current,
+13,Abigail,Phillips,"1413 Vine St, Hamilton, OH 45013",(513) 886-9993,abigail.phillips@jumbojuice-oh.com,Shift Lead,Full-Time,17.25,2022-10-27,Current,
+14,Fatima,Edwards,"7344 High St, Hamilton, OH 45013",(513) 839-2395,fatima.edwards@jumbojuice-oh.com,Shift Lead,Full-Time,16.50,2023-04-04,Current,
+15,Tyler,Martin,"8137 Vine St, Cincinnati, OH 45219",(859) 970-5697,tyler.martin@jumbojuice-oh.com,Team Member,Part-Time,13.50,2024-12-19,Current,
+16,Mia,Brooks,"9066 Mason Montgomery Rd, Cincinnati, OH 45208",(513) 527-3986,mia.brooks@jumbojuice-oh.com,Team Member,Part-Time,13.25,2021-10-18,Current,
+17,Carlos,Green,"5464 Madison Rd, Cincinnati, OH 45208",(859) 272-4367,carlos.green@jumbojuice-oh.com,Team Member,Part-Time,14.25,2026-08-12,Current,
+18,Ava,Phillips,"9054 Fairfield Rd, Oxford, OH 45056",(513) 522-9514,ava.phillips@jumbojuice-oh.com,Team Member,Part-Time,13.75,2021-01-23,Current,
+19,Nora,Allen,"9873 Colerain Ave, Oxford, OH 45056",(513) 603-2538,nora.allen@jumbojuice-oh.com,Team Member,Part-Time,13.50,2020-01-16,Current,
+20,Grace,Ahmed,"7709 Hamilton Ave, Cincinnati, OH 45219",(513) 798-5411,grace.ahmed@jumbojuice-oh.com,Team Member,Part-Time,13.50,2025-03-20,Terminated,2025-12-15
+21,Liam,Patel,"8688 Erie Ave, Cincinnati, OH 45219",(937) 410-9708,liam.patel@jumbojuice-oh.com,Team Member,Part-Time,14.25,2020-04-27,Terminated,2022-03-25
+22,Owen,Sanchez,"1448 Mason Montgomery Rd, Cincinnati, OH 45220",(937) 887-5248,owen.sanchez@jumbojuice-oh.com,Team Member,Part-Time,13.25,2025-05-17,Terminated,2026-10-20
+23,Noah,Brooks,"6621 Oak Ave, Cincinnati, OH 45220",(859) 648-9503,noah.brooks@jumbojuice-oh.com,Team Member,Part-Time,14.25,2022-12-14,Current,
+24,Ruby,Thomas,"474 Dixie Hwy, Oxford, OH 45056",(937) 888-3180,ruby.thomas@jumbojuice-oh.com,Team Member,Part-Time,14.25,2021-09-27,Current,
+25,Julia,Hall,"4842 Hamilton Ave, Hamilton, OH 45011",(937) 974-8617,julia.hall@jumbojuice-oh.com,Team Member,Part-Time,13.25,2025-06-23,Terminated,2026-09-20
+26,Jada,Nguyen,"1927 Madison Rd, Hamilton, OH 45013",(859) 539-9510,jada.nguyen@jumbojuice-oh.com,Team Member,Full-Time,13.25,2024-01-27,Terminated,2024-09-27
+27,Isabella,Nguyen,"7581 Dixie Hwy, Cincinnati, OH 45220",(859) 625-5985,isabella.nguyen@jumbojuice-oh.com,Team Member,Part-Time,14.00,2021-04-30,Current,
+28,Lily,Turner,"3993 Madison Rd, Fairfield, OH 45014",(513) 885-4586,lily.turner@jumbojuice-oh.com,Team Member,Part-Time,13.25,2024-01-30,Current,
+29,Diego,Taylor,"2144 Cincinnati Dayton Rd, Cincinnati, OH 45219",(859) 740-4563,diego.taylor@jumbojuice-oh.com,Team Member,Part-Time,14.00,2023-03-26,Current,
+30,Priya,Robinson,"2107 Fairfield Rd, Mason, OH 45040",(513) 388-4883,priya.robinson@jumbojuice-oh.com,Team Member,Part-Time,13.50,2024-08-18,Current,
+31,Harper,Reed,"1599 Vine St, Cincinnati, OH 45208",(513) 340-4701,harper.reed@jumbojuice-oh.com,Team Member,Part-Time,14.25,2024-10-11,Current,
+32,Olivia,Fisher,"6891 Princeton Rd, West Chester, OH 45069",(513) 852-8644,olivia.fisher@jumbojuice-oh.com,Team Member,Part-Time,14.00,2026-07-22,Current,
+33,Chloe,Chen,"2011 Reading Rd, Hamilton, OH 45011",(513) 504-6406,chloe.chen@jumbojuice-oh.com,Team Member,Part-Time,13.25,2019-10-04,Terminated,2021-08-25
+34,Jayden,Gonzalez,"3456 Elm St, Norwood, OH 45212",(513) 562-6513,jayden.gonzalez@jumbojuice-oh.com,Team Member,Part-Time,13.25,2024-11-13,Terminated,2025-07-24
+35,Elena,Davis,"5240 Ludlow Ave, Norwood, OH 45212",(937) 502-9004,elena.davis@jumbojuice-oh.com,Team Member,Part-Time,14.00,2026-04-29,Current,
+36,Chloe,Turner,"6781 Dixie Hwy, Hamilton, OH 45013",(513) 281-6178,chloe.turner@jumbojuice-oh.com,Team Member,Part-Time,13.25,2024-02-23,Current,
+37,Abigail,Miller,"9392 Vine St, Norwood, OH 45212",(513) 853-2710,abigail.miller@jumbojuice-oh.com,Team Member,Full-Time,13.75,2022-01-17,Current,
+38,Jasmine,Gonzalez,"6408 High St, Norwood, OH 45212",(513) 307-9622,jasmine.gonzalez@jumbojuice-oh.com,Team Member,Part-Time,14.25,2020-11-03,Current,
+39,Zoe,Cooper,"5366 Tylersville Rd, Oxford, OH 45056",(513) 285-3978,zoe.cooper@jumbojuice-oh.com,Team Member,Part-Time,13.50,2022-02-27,Current,
+40,Isaac,Edwards,"7099 Dixie Hwy, Norwood, OH 45212",(513) 899-8718,isaac.edwards@jumbojuice-oh.com,Team Member,Part-Time,14.00,2024-09-13,Current,
+41,Alexis,Campbell,"7875 Colerain Ave, Norwood, OH 45212",(513) 821-6079,alexis.campbell@jumbojuice-oh.com,Team Member,Part-Time,13.75,2021-06-08,Current,
+42,Nora,Miller,"6554 Ludlow Ave, Cincinnati, OH 45220",(513) 984-4266,nora.miller@jumbojuice-oh.com,Team Member,Part-Time,13.50,2025-06-13,On Leave,
+43,Aarav,Mitchell,"2063 High St, Norwood, OH 45212",(513) 407-8354,aarav.mitchell@jumbojuice-oh.com,Team Member,Part-Time,13.75,2022-09-18,Current,
+44,Jayden,Jackson,"5288 Reading Rd, Fairfield, OH 45014",(859) 652-6312,jayden.jackson@jumbojuice-oh.com,Team Member,Part-Time,14.25,2025-10-26,Current,
+45,Wyatt,Mitchell,"1605 Maple Ave, Fairfield, OH 45014",(513) 838-4725,wyatt.mitchell@jumbojuice-oh.com,Team Member,Part-Time,13.75,2020-05-22,Current,
+46,Noah,Hughes,"9847 Maple Ave, Cincinnati, OH 45208",(937) 926-9254,noah.hughes@jumbojuice-oh.com,Team Member,Part-Time,14.25,2025-10-12,Current,
+47,Leah,Clark,"5796 Cincinnati Dayton Rd, Cincinnati, OH 45220",(859) 939-9443,leah.clark@jumbojuice-oh.com,Team Member,Part-Time,13.75,2020-08-29,Current,
+48,Leah,Singh,"6346 Erie Ave, Fairfield, OH 45014",(859) 209-6933,leah.singh@jumbojuice-oh.com,Team Member,Full-Time,14.25,2022-12-20,Terminated,2024-01-16
+49,Caleb,White,"6391 Hamilton Ave, Fairfield, OH 45014",(937) 978-4083,caleb.white@jumbojuice-oh.com,Team Member,Full-Time,13.75,2023-01-15,Current,
+50,Madison,Lopez,"1603 Dixie Hwy, Hamilton, OH 45013",(513) 569-5706,madison.lopez@jumbojuice-oh.com,Team Member,Part-Time,14.00,2021-12-02,Terminated,2023-06-14

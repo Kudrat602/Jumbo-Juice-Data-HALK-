@@ -1,0 +1,51 @@
+Vendor_ID,Vendor_Name,Contact_Person,Phone_Number,Email,Address,Website
+1,Tri-State Frozen Fruit Co.,Carlos Collins,(513) 401-5484,orders@tristatefrozenfruitco.com,"7608 Reading Rd, Fairfield, OH 45014",https://www.tristatefrozenfruitco.com
+2,Ohio Valley Berry Farms,Isabella Garcia,(513) 580-5297,orders@ohiovalleyberryfarms.com,"375 Cincinnati Dayton Rd, Cincinnati, OH 45220",
+3,Queen City Fruit Supply,Lucas Edwards,(513) 987-9608,orders@queencityfruitsupply.com,"5605 Princeton Rd, Cincinnati, OH 45220",https://www.queencityfruitsupply.com
+4,Findlay Market Produce Wholesale,Marcus Edwards,(859) 594-7699,orders@findlaymarketproducewh.com,"4596 Maple Ave, Norwood, OH 45212",https://www.findlaymarketproducewh.com
+5,Miami Valley Growers,Alexis Roberts,(513) 681-6587,orders@miamivalleygrowers.com,"4496 Vine St, Norwood, OH 45212",https://www.miamivalleygrowers.com
+6,Great Lakes Fresh Produce,Gabriel Gonzalez,(513) 646-6555,orders@greatlakesfreshproduce.com,"6579 Fairfield Rd, Hamilton, OH 45013",https://www.greatlakesfreshproduce.com
+7,Buckeye Farm Direct,Kayla Kaur,(513) 824-7769,orders@buckeyefarmdirect.com,"2980 Tylersville Rd, Cincinnati, OH 45219",https://www.buckeyefarmdirect.com
+8,Midwest Dairy Partners,Caleb Phillips,(859) 817-9336,orders@midwestdairypartners.com,"3221 Madison Rd, West Chester, OH 45069",
+9,Butler County Creamery,Jacob Cooper,(513) 416-3334,orders@butlercountycreamery.com,"5393 Main St, West Chester, OH 45069",https://www.butlercountycreamery.com
+10,Kroger Foodservice Dairy,Kayla Kaur,(513) 595-7225,orders@krogerfoodservicedairy.com,"5986 Fairfield Rd, Hamilton, OH 45013",https://www.krogerfoodservicedairy.com
+11,Sunrise Juice Distributors,Adrian King,(513) 983-3762,orders@sunrisejuicedistributo.com,"241 Colerain Ave, Mason, OH 45040",https://www.sunrisejuicedistributo.com
+12,Riverbend Beverage Co.,Owen Murphy,(513) 289-6618,orders@riverbendbeverageco.com,"2866 Elm St, Hamilton, OH 45011",https://www.riverbendbeverageco.com
+13,Amazonia Superfoods LLC,Elijah Davis,(937) 728-8704,orders@amazoniasuperfoods.com,"9324 Fairfield Rd, Cincinnati, OH 45219",https://www.amazoniasuperfoods.com
+14,Pure Earth Organics,Andre Carter,(859) 976-4568,orders@pureearthorganics.com,"2712 Bridge St, Hamilton, OH 45011",https://www.pureearthorganics.com
+15,NutriSource Supplements,Emily Turner,(937) 492-8542,orders@nutrisourcesupplements.com,"5602 Main St, Hamilton, OH 45011",https://www.nutrisourcesupplements.com
+16,Peak Performance Nutrition,Julia Allen,(513) 393-5901,orders@peakperformancenutriti.com,"434 Hamilton Ave, Cincinnati, OH 45219",
+17,Cincinnati Pantry Supply,Kai Carter,(513) 896-9165,orders@cincinnatipantrysupply.com,"4508 Reading Rd, Cincinnati, OH 45220",
+18,Heartland Dry Goods,Aiden Martin,(937) 961-2801,orders@heartlanddrygoods.com,"6189 Ludlow Ave, Fairfield, OH 45014",https://www.heartlanddrygoods.com
+19,Sweet Valley Naturals,Chloe Davis,(513) 374-1849,orders@sweetvalleynaturals.com,"8322 Hamilton Ave, Hamilton, OH 45011",
+20,Over-the-Rhine Coffee Roasters,Camila White,(937) 244-5775,orders@overtherhinecoffeeroas.com,"3012 Main St, Fairfield, OH 45014",https://www.overtherhinecoffeeroas.com
+21,Blue Ash Produce Co.,Harper Lee,(513) 572-8747,orders@blueashproduceco.com,"365 Oak Ave, Cincinnati, OH 45219",https://www.blueashproduceco.com
+22,Riverside Orchard Supply,Jasmine Taylor,(859) 886-9036,orders@riversideorchardsupply.com,"2597 Princeton Rd, Oxford, OH 45056",https://www.riversideorchardsupply.com
+23,Northside Fruit Market,Madison Kaur,(513) 209-8421,orders@northsidefruitmarket.com,"2295 Madison Rd, Hamilton, OH 45013",
+24,Mt. Adams Specialty Foods,Maya Mitchell,(937) 651-4673,orders@mtadamsspecialtyfoods.com,"6651 Vine St, Mason, OH 45040",https://www.mtadamsspecialtyfoods.com
+25,Eastgate Wholesale Foods,Nora Singh,(859) 429-4156,orders@eastgatewholesalefoods.com,"660 Vine St, Hamilton, OH 45011",https://www.eastgatewholesalefoods.com
+26,Clifton Natural Foods,Emily Rivera,(859) 304-7331,orders@cliftonnaturalfoods.com,"4500 Cincinnati Dayton Rd, West Chester, OH 45069",https://www.cliftonnaturalfoods.com
+27,Over-the-Rhine Organics,Tyler Lopez,(513) 818-4468,orders@overtherhineorganics.com,"4891 Elm St, Cincinnati, OH 45220",https://www.overtherhineorganics.com
+28,Kenwood Fresh Distributors,Harper Phillips,(859) 802-3070,orders@kenwoodfreshdistributo.com,"4408 Tylersville Rd, Hamilton, OH 45011",https://www.kenwoodfreshdistributo.com
+29,Sharonville Food Service,Chloe Nguyen,(513) 670-2449,orders@sharonvillefoodservice.com,"377 Mason Montgomery Rd, Cincinnati, OH 45219",https://www.sharonvillefoodservice.com
+30,Mason Valley Farms,Adrian Rivera,(937) 558-6525,orders@masonvalleyfarms.com,"855 Cincinnati Dayton Rd, Oxford, OH 45056",https://www.masonvalleyfarms.com
+31,Loveland Berry Patch,Jasmine Miller,(513) 718-2911,orders@lovelandberrypatch.com,"2199 Maple Ave, Cincinnati, OH 45220",
+32,Milford Market Supply,Wyatt Shah,(937) 282-3380,orders@milfordmarketsupply.com,"2284 Bridge St, Fairfield, OH 45014",https://www.milfordmarketsupply.com
+33,Oakley Juice Company,Wyatt Roberts,(513) 272-5668,orders@oakleyjuicecompany.com,"6845 High St, Norwood, OH 45212",
+34,Hyde Park Provisions,Jayden Diaz,(513) 295-2147,orders@hydeparkprovisions.com,"8239 Princeton Rd, Cincinnati, OH 45220",https://www.hydeparkprovisions.com
+35,Covington Coffee Imports,Aaliyah Young,(513) 963-8219,orders@covingtoncoffeeimports.com,"7432 Vine St, Norwood, OH 45212",https://www.covingtoncoffeeimports.com
+36,Newport Nut and Seed Co.,Camila Murphy,(513) 580-6101,orders@newportnutandseedco.com,"7197 Cincinnati Dayton Rd, Cincinnati, OH 45219",https://www.newportnutandseedco.com
+37,Florence Dairy Cooperative,Mia Lee,(937) 733-7359,orders@florencedairycooperati.com,"1525 Vine St, Mason, OH 45040",
+38,Erlanger Supply House,Lucas Carter,(513) 875-1480,orders@erlangersupplyhouse.com,"1134 Elm St, Hamilton, OH 45013",https://www.erlangersupplyhouse.com
+39,Middletown Grain Mill,Grace Green,(513) 505-7209,orders@middletowngrainmill.com,"5878 Elm St, Oxford, OH 45056",
+40,Lebanon Honey Farm,Elijah Campbell,(513) 456-3431,orders@lebanonhoneyfarm.com,"4271 Oak Ave, Cincinnati, OH 45219",https://www.lebanonhoneyfarm.com
+41,Springboro Fresh Greens,Jada Flores,(859) 609-9782,orders@springborofreshgreens.com,"5365 Colerain Ave, Hamilton, OH 45013",https://www.springborofreshgreens.com
+42,Monroe Valley Creamery,Noah Allen,(859) 715-1581,orders@monroevalleycreamery.com,"4186 Elm St, Hamilton, OH 45013",https://www.monroevalleycreamery.com
+43,Hamilton Fruit Exchange,Julia Hughes,(513) 959-2081,orders@hamiltonfruitexchange.com,"3545 Maple Ave, Mason, OH 45040",https://www.hamiltonfruitexchange.com
+44,Oxford Organic Growers,Maya Baker,(513) 355-9781,orders@oxfordorganicgrowers.com,"2192 Princeton Rd, Fairfield, OH 45014",https://www.oxfordorganicgrowers.com
+45,Batavia Bulk Foods,Anika Kim,(937) 824-8310,orders@bataviabulkfoods.com,"8061 High St, Cincinnati, OH 45220",https://www.bataviabulkfoods.com
+46,Anderson Township Produce,Jacob Jackson,(859) 714-6725,orders@andersontownshipproduc.com,"5868 Bridge St, West Chester, OH 45069",https://www.andersontownshipproduc.com
+47,Westwood Citrus Supply,Deja Roberts,(513) 282-1008,orders@westwoodcitrussupply.com,"862 Maple Ave, Oxford, OH 45056",https://www.westwoodcitrussupply.com
+48,Price Hill Farm Stand,Isaac Harris,(859) 297-8049,orders@pricehillfarmstand.com,"9171 Cincinnati Dayton Rd, Norwood, OH 45212",https://www.pricehillfarmstand.com
+49,Norwood Packaging and Supply,Mia Collins,(859) 834-2405,orders@norwoodpackagingandsup.com,"9548 Colerain Ave, Cincinnati, OH 45220",https://www.norwoodpackagingandsup.com
+50,Reading Road Wholesale,Mia Sanchez,(513) 727-2416,orders@readingroadwholesale.com,"466 Dixie Hwy, Oxford, OH 45056",

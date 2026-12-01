@@ -1,0 +1,51 @@
+Customer_ID,First_Name,Last_Name,Email,Phone_Number,Password,Status,Join_Date
+1,Isabella,Smith,isabella.smith357@yahoo.com,(513) 961-2208,2d802cc73d151b186f5c5146c8ba8fa6386c01917cf4399cbcd0b1fe282e7512,Juicy Perks,2024-02-04
+2,Victoria,Green,victoria.green26@outlook.com,(859) 278-4861,934d1b2a52295c397a9cdc8eb6a25ba915372a68cf73ab70f62641ccaf95958e,Juicy Perks,2024-05-10
+3,Elijah,Martin,elijah.martin304@icloud.com,(513) 973-5040,b22095b25cc2f29db18659f5818383ee4952e24a98385072435dfe9ce0d88c5a,Juicy Perks,2026-05-30
+4,Deja,Garcia,deja.garcia503@yahoo.com,(937) 257-9412,f423eccf3efb8e2918325709a2af56cc0672312c19553ab82a5dcd4d3ed3bb4d,Juicy Perks,2026-05-07
+5,Nora,Bennett,nora.bennett100@outlook.com,(513) 525-8422,0b8948a5c01bfe5778372ea0d06929bfc881620822a116a0bcf64c198e66b10b,Juicy Perks,2024-05-13
+6,Elijah,Phillips,elijah.phillips438@mail.uc.edu,(513) 271-3212,ec3dd03f5d3fddb8a1dfda270d20a6c1c6d7ea93771793c25a4fe591c1f019f3,Inactive,2023-07-09
+7,Ava,Roberts,ava.roberts996@mail.uc.edu,(513) 868-9234,d56f2617658eca9dadeb9391d05287cabaf5097fb429d7c269a206d8c2a2b451,Juicy Perks,2025-10-04
+8,Sofia,Gray,sofia.gray423@yahoo.com,(859) 224-4042,a15c3626e93c31f92334dc71803ad152f59beecaade672a52a7f64d90d5d9e0e,Inactive,2025-08-24
+9,Wyatt,King,wyatt.king581@yahoo.com,(859) 265-9662,4fa051984386e30fd3e951905a7571e6f22b3ea662bc910b712caf877223118a,Juicy Perks,2024-12-22
+10,Ava,Chen,ava.chen421@icloud.com,(513) 966-6334,2dc676dcb45eb1ea29e0197c6aca30c47249823e625135ecbfe9abb47bbff984,Juicy Perks,2024-08-24
+11,Fatima,Gray,fatima.gray311@mail.uc.edu,(937) 652-4799,0be27ad9f7aefdf683eebd614bd6bed8713d5a17dc9ab0183608f34a4a3d01d5,Juicy Perks,2026-04-02
+12,Ava,Turner,ava.turner295@mail.uc.edu,(937) 858-5497,e23c308cf6c085e6914c62ecf90b6eb0f0270690fe7042b4f193fb014f1df9f8,Juicy Perks,2025-02-17
+13,Mia,Collins,mia.collins570@gmail.com,(513) 581-4314,6d0b3f7604257c435fb57bbee5156aa9984c25bd9a5c9edeedaf93505239bddb,Juicy Perks,2024-08-02
+14,Camila,Edwards,camila.edwards563@outlook.com,(859) 249-1815,7dc9d65383eaed6abb1b39f2d42a1e129c4683245a6d62e9fff4ade7ddf3700b,Juicy Perks,2026-05-09
+15,Julia,King,julia.king308@outlook.com,(937) 365-8086,03810a54c75c8dbc4334c6c7286de28748dbef37983f436d9ed754c9ef36dcce,Juicy Perks,2024-11-11
+16,Madison,Brown,madison.brown815@mail.uc.edu,(513) 307-5660,ab0ba0ceae65e284bf4b3e95fd617d6d4c89b5e134305f63301c374ec2405683,Juicy Perks,2024-03-04
+17,Nora,Green,nora.green697@mail.uc.edu,(513) 945-6424,ece4c2371dd47edd8bf044bdf90d2ad9601b6dd9be3a33691857944ff55a3c0f,Juicy Perks,2025-09-16
+18,Liam,Miller,liam.miller656@icloud.com,(513) 605-8610,9294e4a247c9e8012e44a4480e84559ead604bf3ed71389ef1f4402da4261d58,Juicy Perks,2023-03-18
+19,Jayden,Brooks,jayden.brooks726@icloud.com,(513) 445-5900,3593fa22fb2552cec301af5b8095f251ace2e786221dccee81ae67a5cd1a27a0,Juicy Perks,2024-08-29
+20,Victoria,Scott,victoria.scott11@icloud.com,(859) 542-4118,e3e90c38d8e53b328204898bd1a59a571e888ba134b9668a763b2b6ed357fb8b,Juicy Perks,2024-04-06
+21,Ruby,Young,ruby.young823@mail.uc.edu,(937) 503-3390,e329bcffe9d418ef4a3808617f7820762c80f34a4587d0888029870e42814df5,Inactive,2023-05-19
+22,Aarav,Kaur,aarav.kaur923@outlook.com,(859) 537-2640,6e8d1f7929fefe49878d2d0ef8fb8b01e8fc9d8bc4db550faf0d13dd10a03393,Inactive,2023-04-21
+23,Zara,Taylor,zara.taylor529@mail.uc.edu,(513) 690-7515,362e397455485cf31341a8a919caff6879087527a679be3cb186ba9d6c640427,Juicy Perks,2024-05-08
+24,Benjamin,Collins,benjamin.collins476@outlook.com,(937) 626-5643,b4be374a020646119eb5e71d9bc5b83090baec487d1488906346934e0a81e99f,Juicy Perks,2025-05-15
+25,Kayla,Johnson,kayla.johnson719@yahoo.com,(513) 881-2606,10f5573de4050861af123dc9f4fd521118fce010c4e32a49798fafa163ee2508,Juicy Perks,2024-10-27
+26,Rohan,Ahmed,rohan.ahmed304@mail.uc.edu,(513) 439-3205,356e42ba4de790e344f293bc5f69d2ba426b81a2c1d97cbf69d3db93e4a73262,Juicy Perks,2023-08-30
+27,Brianna,Reed,brianna.reed233@gmail.com,(859) 402-7511,4ad55bd13b32046596ca052eb5e4eca3afc24cbe00586f874e5d1d1bfe48dff9,Inactive,2023-08-28
+28,Benjamin,Mitchell,benjamin.mitchell799@mail.uc.edu,(513) 456-4264,87f5014147dea40530e931c831d77ff534e02515567725c3076d4914fe3acc5d,Juicy Perks,2023-06-26
+29,Aarav,Sanchez,aarav.sanchez73@yahoo.com,(859) 966-5728,1d11e2d3556bc076743d8b30101a9a4f4c2d7cb3f32d98c704f5e8332275c124,Juicy Perks,2023-11-20
+30,Wyatt,Diaz,wyatt.diaz90@icloud.com,(859) 344-9052,31b02cfd8498916549826ed92a48acb97b9fefc2d601cf55055f90ec091c7215,Juicy Perks,2024-01-22
+31,Alexis,Gonzalez,alexis.gonzalez800@gmail.com,(513) 736-9294,0663171eaf63ef39de072d670ed47b76a01f005cb238bc171ac66c15c94b0a4e,Juicy Perks,2025-08-02
+32,Adrian,Lewis,adrian.lewis153@gmail.com,(937) 415-7301,404d217f40586da3bac853686c6eaf4a829c93c4332138db900dc60b15fa4ac3,Juicy Perks,2026-03-09
+33,Diego,Reed,diego.reed760@icloud.com,(513) 395-5758,de94b58f7e366494de544930eb6d876fcda046adae9233981ef182c8b8cb4bc3,Juicy Perks,2026-02-12
+34,Elijah,Green,elijah.green782@yahoo.com,(937) 791-8014,cc7264d2180c851204609ffafafcdcf4d07d84e277c1564ba11a2ab70e758a9e,Juicy Perks,2025-12-25
+35,Kayla,Wright,kayla.wright678@yahoo.com,(513) 415-8863,ff2a0e6bad82e0a6eefe1b67589e612bee76cbc54bd987ca75f7003b23fd23a2,Juicy Perks,2025-02-07
+36,Victoria,Carter,victoria.carter829@yahoo.com,(513) 884-9653,1c512320f4a916a87628fa15e3ed5d3681d8310394962716396d50aee3974031,Juicy Perks,2026-02-07
+37,Marcus,Young,marcus.young317@mail.uc.edu,(513) 383-5772,fab3f2fa66a5e275f46454a7007a3f36df2e980aed3eef6114083489ab8c3054,Inactive,2024-12-05
+38,Aiden,Campbell,aiden.campbell528@gmail.com,(859) 928-3649,cc273e9c6da972a769d4dbe7dd636f5a251964b7dca63188d70a9f40b6dee0a3,Juicy Perks,2024-05-23
+39,Aaliyah,Fisher,aaliyah.fisher147@mail.uc.edu,(513) 617-8445,96fa7f8083e704656eb12821cf7333292863af7cdf0474b4849c14bccc558252,Juicy Perks,2026-06-02
+40,Jacob,Hughes,jacob.hughes24@outlook.com,(513) 282-5242,ae43c078cb8e77f4553f5cc1733efbf99351866f94140acabc2cef56fccb07f1,Juicy Perks,2025-11-10
+41,Hannah,Thomas,hannah.thomas109@outlook.com,(937) 530-9901,2a6b740930b15bcb12505b2f45757c3f8b3a391a813b9bd1f0580437be0d6bea,Juicy Perks,2026-04-20
+42,Sara,Turner,sara.turner601@yahoo.com,(513) 462-6725,0fec5809b52a7413665ea92357633956921a3a9f5a962459bfce3c646f74c3a6,Juicy Perks,2023-06-28
+43,Grace,Sanchez,grace.sanchez928@icloud.com,(513) 455-6003,671a7ba0118e353fd30c9e5e3dc5a53d684b6811463c044211631992e1f3f782,Juicy Perks,2026-06-18
+44,Emily,Kelly,emily.kelly50@mail.uc.edu,(859) 939-6632,8790918fddd8102634465a2c4e427f6d54091afccf29e5739dbf8cfb6b7e1ada,Inactive,2024-03-11
+45,Owen,Phillips,owen.phillips259@gmail.com,(937) 473-3519,5e6fb4b17893dd3d903937ecfdd2c7c0bca7492141b12fff31310628380fcef6,Juicy Perks,2025-11-18
+46,Julia,Young,julia.young433@gmail.com,(513) 277-9943,0ea7e8fe3fb3c1434ea88d21fa32beba37f4e2dbaadf7c4b3b375411ff99353e,Juicy Perks,2024-02-25
+47,Gabriel,Johnson,gabriel.johnson891@outlook.com,(513) 791-2902,a419b376db9a2a1a3b76afe306b043c0e5314eaeb3a416536ac80c9911a34e35,Juicy Perks,2025-08-02
+48,Zoe,Collins,zoe.collins451@gmail.com,(859) 956-8166,652d6db3d0d8960cab8f116712d029e76053bfab4fa136370e86874c855cfaa3,Juicy Perks,2025-06-08
+49,Jayden,Baker,jayden.baker15@yahoo.com,(513) 873-8389,97e699efd26713930166f320bdc05db8a28a48651fca0a774326bf48d64ab4b8,Juicy Perks,2026-04-11
+50,Hannah,Perez,hannah.perez416@gmail.com,(937) 840-7934,f884d083771b45b49ec95ab5fc115015e6dbd33c6d29485857dd48322342f989,Juicy Perks,2026-06-02
